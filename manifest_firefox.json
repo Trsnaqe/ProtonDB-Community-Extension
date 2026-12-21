@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "ProtonDB Community Extension",
-  "description": "Elevate Your Linux Gaming Experience with ProtonDB Community Extension!",
+  "name": "__MSG_extensionName__",
+  "description": "__MSG_extensionDescription__",
   "version": "1.4.21",
   "permissions": [
     "storage"
@@ -81,5 +81,6 @@
   "host_permissions": [
     "https://store.steampowered.com/*",
     "https://www.protondb.com/*"
-  ]
+  ],
+  "default_locale": "en"
 }
