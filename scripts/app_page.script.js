@@ -78,10 +78,10 @@ async function initializeExtension() {
             const rankRowsContainer = document.createElement("div");
             rankRowsContainer.classList.add("protondb_rank_rows");
             rankRowsContainer.appendChild(
-                createRankRow("ProtonDB Rank:", gameData.tier, gameData.tier)
+                createRankRow(t("protonDbRank"), gameData.tier, gameData.tier)
             );
             rankRowsContainer.appendChild(
-                createRankRow("Trending Rank:", gameData.trendingTier, gameData.trendingTier)
+                createRankRow(t("trendingRank"), gameData.trendingTier, gameData.trendingTier)
             );
             parentDiv.appendChild(rankRowsContainer);
 

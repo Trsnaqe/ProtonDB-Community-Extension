@@ -1,6 +1,17 @@
 // Browser API compatibility
 const browserAPI = typeof browser !== 'undefined' ? browser : chrome;
 
+// i18n
+const i18n = browserAPI.i18n;
+/**
+ * Translation helper. `t` is short for "translate", named after the
+ * identically named `t!()` macro in the `rust-i18n` crate.
+ * @param {string} key - Key in messages.json
+ * @param {string[]} [subs] - Placeholder substitution values
+ * @returns {string}
+ */
+const t = (key, subs) => i18n.getMessage(key, subs);
+
 // Mutation Observers
 const observers = [];
 

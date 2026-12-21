@@ -13,9 +13,16 @@ function createRankRow(rankTitle, rankValue, textColor) {
 
   const summaryDiv = createDivWithClasses("summary", "column", "protondb_rank");
 
+  const tierKey = (tier) => {
+    if (!tier) return null;
+    return `tier${tier.charAt(0).toUpperCase()}${tier.slice(1)}`;
+  };
+
   const rankValueSpan = document.createElement("span");
   rankValueSpan.classList.add("protondb_rank_value");
-  rankValueSpan.textContent = rankValue || "N/A";
+  rankValueSpan.textContent = rankValue
+    ? t(tierKey(rankValue)) || rankValue
+    : t("notApplicable");
   rankValueSpan.style.color = colors[textColor] || colors.unknown;
   rankValueSpan.setAttribute("data-tier", rankValue);
 
@@ -41,9 +48,9 @@ function createPlatformRow(isNative) {
     div.classList.add(...classes);
     return div;
   };
-  const icon = isNative ? "✔" : "✘";
+  const statusText = isNative ? t("yes") : t("no");
   const subtitleDiv = createDivWithClasses("subtitle", "column");
-  subtitleDiv.textContent = "Native Linux?";
+  subtitleDiv.textContent = t("nativeLinux");
 
   const summaryDiv = createDivWithClasses(
     "summary",
@@ -53,7 +60,7 @@ function createPlatformRow(isNative) {
 
   const platformValueSpan = document.createElement("span");
   platformValueSpan.classList.add("protondb_isNative_value");
-  platformValueSpan.textContent = icon;
+  platformValueSpan.textContent = statusText;
   platformValueSpan.style.color = "#67c1f5";
   platformValueSpan.setAttribute("data-isNative", isNative);
 

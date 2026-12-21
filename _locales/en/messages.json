@@ -1,0 +1,40 @@
+{
+  "yes": {
+    "message": "Yes",
+    "description": "Generic affirmative answer."
+  },
+  "no": {
+    "message": "No",
+    "description": "Generic negative answer."
+  },
+  "notApplicable": {
+    "message": "N/A",
+    "description": "Shown when a compatibility tier or value is unavailable."
+  },
+  "extensionName": {
+    "message": "ProtonDB Community Extension",
+    "description": "Extension name shown in the browser and add-on store."
+  },
+  "extensionDescription": {
+    "message": "Elevate Your Linux Gaming Experience with ProtonDB Community Extension!",
+    "description": "Extension description shown in the browser and add-on store."
+  },
+  "protonDbRank": {
+    "message": "ProtonDB Rank:",
+    "description": "Label for the overall ProtonDB compatibility tier. 'Rank' refers to the tier (Gold, Silver, etc.), not a ranking position."
+  },
+  "trendingRank": {
+    "message": "Trending Rank:",
+    "description": "Label for the compatibility tier based on recent reports (ProtonDB API field 'trendingTier'). 'Trending' means recent, not popular or trending upward."
+  },
+  "nativeLinux": {
+    "message": "Native Linux?",
+    "description": "Label asking whether the game has a native Linux build."
+  },
+  "tierPlatinum": { "message": "Platinum" },
+  "tierGold": { "message": "Gold" },
+  "tierSilver": { "message": "Silver" },
+  "tierBronze": { "message": "Bronze" },
+  "tierBorked": { "message": "Borked" },
+  "tierPending": { "message": "Pending" }
+}

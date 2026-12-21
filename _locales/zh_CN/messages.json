@@ -1,0 +1,40 @@
+{
+  "yes": {
+    "message": "是",
+    "description": "通用肯定回答。"
+  },
+  "no": {
+    "message": "否",
+    "description": "通用否定回答。"
+  },
+  "notApplicable": {
+    "message": "不适用",
+    "description": "当兼容性等级或数值不可用时显示。"
+  },
+  "extensionName": {
+    "message": "ProtonDB 社区拓展",
+    "description": "扩展名称，显示在浏览器和附加组件商店中。"
+  },
+  "extensionDescription": {
+    "message": "借助 ProtonDB 社区扩展，提升您的 Linux 游戏体验！",
+    "description": "扩展描述，显示在浏览器和附加组件商店中。"
+  },
+  "protonDbRank": {
+    "message": "ProtonDB 评级：",
+    "description": "ProtonDB 综合兼容性等级的标签。“Rank”指等级（Gold、Silver 等），不是排名位置。"
+  },
+  "trendingRank": {
+    "message": "近期评级：",
+    "description": "基于近期报告计算的兼容性等级标签（ProtonDB API 字段 'trendingTier'）。“Trending”指近期，不是热门或上升趋势。"
+  },
+  "nativeLinux": {
+    "message": "Linux 原生？",
+    "description": "询问游戏是否有原生 Linux 版本的标签。"
+  },
+  "tierPlatinum": { "message": "铂金" },
+  "tierGold": { "message": "黄金" },
+  "tierSilver": { "message": "白银" },
+  "tierBronze": { "message": "青铜" },
+  "tierBorked": { "message": "无法运行" },
+  "tierPending": { "message": "待定" }
+}
